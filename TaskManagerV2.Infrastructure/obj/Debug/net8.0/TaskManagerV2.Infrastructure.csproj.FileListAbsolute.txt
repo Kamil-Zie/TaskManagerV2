@@ -1,0 +1,70 @@
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.deps.json
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.runtimeconfig.json
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.dll
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.pdb
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfo.cs
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.sourcelink.json
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskMana.B3C905D2.Up2Date
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\refint\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.genruntimeconfig.cache
+C:\Users\dawid\source\repos\TaskManagerV2\TaskManagerV2.Infrastructure\obj\Debug\net8.0\ref\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.deps.json
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.runtimeconfig.json
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.dll
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.pdb
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfo.cs
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskMana.B3C905D2.Up2Date
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\refint\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.genruntimeconfig.cache
+C:\Users\dawid\source\repos\TaskManagerV2.Infrastructure\obj\Debug\net8.0\ref\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.deps.json
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.runtimeconfig.json
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.dll
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.pdb
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfo.cs
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskMana.B3C905D2.Up2Date
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\refint\TaskManagerV2.Infrastructure.dll
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.genruntimeconfig.cache
+C:\Users\dawid\source\repos\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\ref\TaskManagerV2.Infrastructure.dll
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.deps.json
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.runtimeconfig.json
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.dll
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\bin\Debug\net8.0\TaskManagerV2.Core.pdb
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.AssemblyInfo.cs
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.sourcelink.json
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskMana.B3C905D2.Up2Date
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.dll
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\refint\TaskManagerV2.Infrastructure.dll
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.pdb
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\TaskManagerV2.Infrastructure.genruntimeconfig.cache
+C:\Users\kamil\Desktop\Studia\2 ROK\Programowanie_Inzynieria\Ćwiczenia\TaskManagerV2-Repo\TaskManagerV2.Infrastructure\obj\Debug\net8.0\ref\TaskManagerV2.Infrastructure.dll

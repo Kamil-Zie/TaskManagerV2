@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TaskManagerV2.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\TaskManagerV2.Core\\TaskManagerV2.Core.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\TaskManagerV2.Infrastructure\\TaskManagerV2.Infrastructure.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\TaskManagerV2.Tests\\TaskManagerV2.Tests.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
